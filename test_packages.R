@@ -1,2 +1,2 @@
 library (RPostgres)
-library (tidyverse) # Often used in data science
+library (tidyverse) # load many packages Often used in data science
